@@ -1,7 +1,7 @@
 using Kana.Ikimi.SocketFrame.Micro.Scaffolding;
 
-namespace Kana.Ikimi.SocketFrame.Micro {
+namespace Kana.Ikimi.SocketFrame.Micro.Delegates {
 
-    public delegate void Configure(BindingBroker bindingBroker, ConfigurationBroker configBroker);
+    public delegate void Configure(IConfigurationBroker configurationBroker);
 
 }
